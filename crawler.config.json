@@ -1,0 +1,18 @@
+{
+  "outputRoot": "D:\\LLMRAG",
+  "authStatePath": ".\\auth\\twitter-state.json",
+  "baseUrl": "https://x.com",
+  "browserChannel": "msedge",
+  "browserHeadless": true,
+  "intervalHours": 24,
+  "maxItemsPerUser": 40,
+  "scrollRounds": 8,
+  "scrollDelayMs": 1500,
+  "users": [
+    "karpathy",
+    "sama",
+    "AndrewYNg",
+    "fchollet",
+    "ylecun"
+  ]
+}
