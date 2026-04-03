@@ -39,6 +39,11 @@ function fmtDateForFile(d) {
   const m = String(d.getMonth() + 1).padStart(2, "0");
   const day = String(d.getDate()).padStart(2, "0");
   return `${y}-${m}-${day}`;
+  sssss
+  sdsaq
+  saqqq
+  qqqq
+  safa1
 }
 
 function fmtDateTime(d) {
